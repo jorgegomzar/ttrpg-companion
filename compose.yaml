@@ -3,5 +3,3 @@ services:
     build: .
     ports:
       - "80"
-    labels:
-      - "traefik.http.middlewares.web-app-auth.basicauth.users=${BASIC_AUTH_USERS}"
